@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Ubuntu";
+    font-weight: 400;
+    font-style: normal;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 80px;
+    background-color: #d0ecf181;
+    border-bottom: 1px solid lightgray;
+}
+.create-btn button{
+    background-color: navy;
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 50px;
+    border: none;
+    outline: none;
+}
+.hero-section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    min-height: 60vh;
+    background: linear-gradient(to bottom,#d0ecf181,#fcfdfd9d);
+}
+.txt h1{
+    font-size: 30px;
+    font-weight: bold;
+}
+.txt p{
+    font-size: 10px;
+    color: gray;
+    margin: 10px 0px;
+}
+.txt .searchbar{
+    background-color: white;
+    padding: 10px;
+    display: flex;
+    border: 1px solid lightgray;
+    align-items: center;
+    border-radius: 5px;
+    justify-content: center;
+}
+.txt .searchbar input{
+    width: 80%;
+    border: none;
+    font-size: 12px;
+    font-weight: 400;
+    outline: none;
+    background: transparent;
+}
+.txt .searchbar button{
+    background-color: navy;
+    color: white;
+    padding: 7px 15px;
+    font-size: 10px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+.icons{
+    margin-right: 8px;
+}
+.icons i{
+    color: gray;
+}
+/* company design css */
+.comapnies{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: center;
+}
+.comapnies p{
+    font-size: 13px;
+    font-weight: 400;
+    color: gray;
+    
+}
+.companiesdetails{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.companiesdetails .c_logo{
+    margin: 0 10px;
+    border: 1px solid rgb(241, 241, 241);
+    padding: 10px;
+}
+.companiesdetails .c_logo img{
+    width: 100px;
+    cursor: pointer;
+
+}
+.course{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: left;
+    margin: 30px 0px;
+}
+.courseheading{
+    width: 50%;
+    margin: 30px 0px;
+    text-align: center;
+}
+.courseheading h3{
+    font-weight: bold;
+}
+.courseheading p{
+    font-size: 12px;
+    margin: 10px 0px;
+}
+.courseimg img{
+    width: 200px;
+    height: auto;
+}
+.course1{
+    border: 1px solid rgb(185, 185, 185);
+    width: 200px;
+    height: auto;
+    padding: 10px;
+    margin: 10px 10px;
+    border-radius: 10px;
+}
+.course-heading h5{
+    font-weight: bold;
+}
+.price h5{
+    font-weight: bold;
+}
+.course-details{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.allcourse button{
+    border: 1px solid rgb(145, 145, 145);
+    padding: 10px 40px;
+    color: navy;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 30px 0px;
+    background: transparent;
+}
+.allcourse button:hover{
+    transform: scale(1.1);
+}
+/* testimonial section */
+.f_heading img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.f_heading{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: row;
+}
+.ftext{
+    margin-left: 10px;
+}
+.testiomonial{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    text-align: left;
+}
+.testimonialheading{
+    text-align: center;
+}
+.testimonialheading h3{
+    font-weight: bold;
+    font-size: 18px;
+    margin: 20px 0px;
+}
+.testimonialheading p{
+    font-size: 13px;
+    color: gray;
+    margin-bottom: 40px;
+}
+.feeback1{
+    border: 1px solid lightgray;
+    width: 240px;
+    height: auto;
+    padding: 20px;
+    margin: 10px 10px;
+    border-radius: 10px;
+}
+.parac p{
+    font-size: 13px;
+    margin: 20px 0px;
+}
+.start{
+    margin: 10px 0px;
+}
+.maintestiomonial{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+/* call to action */
+.callaction{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    margin: 80px 0px;
+}
+.calltxt p{
+    font-size: 12px;
+}
+.calltxt button{
+    background-color: blue;
+    color: white;
+    padding: 7px 20px;
+    border-radius: 5px;
+    margin: 20px 0px;
+    border: none;
+    outline: none;
+
+}
+/* footer design */
+footer{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: black;
+    padding: 20px;
+    color: white;
+    height: auto;
+    line-height: 30px;
+   
+}
+.copyright{
+    text-align: center;
+    background-color: black;
+    color: white;
+    border-top: 0.1px solid lightgray;
+    padding: 20px 0px;
+}
+.companylinks li{
+    list-style: none;
+}
+.companylinks li a{
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+.search input{
+    background: transparent;
+    border: 1px solid rgb(68, 67, 67);
+    padding: 5px;
+}
